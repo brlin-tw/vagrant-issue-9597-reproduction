@@ -38,7 +38,7 @@ The following are the minimal steps to reproduce the issue:
     vagrant up
     ```
 
-  The Ansible provisioner should fail with the following similar error message:
+   The Ansible provisioner should fail with the following similar error message:
 
     ```text
     TASK [Ping the host] ***********************************************************
